@@ -562,3 +562,14 @@ footer{padding:56px 0 26px;border-top:1px solid var(--line);background:rgba(255,
   .card .model{font-size:14.5px;margin:1px 0 4px}
   .card .price{font-size:16.5px;margin:2px 0 8px}
 }
+
+/* ================= v8 — بطاقة واحدة بعرض الشاشة على الجوال (صور كبيرة) ================= */
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr;gap:14px}
+  .thumb{padding:8px}
+  .card .body{padding:13px 14px 14px}
+  .card .model{font-size:16px;margin:2px 0 5px}
+  .card .price{font-size:18px;margin:2px 0 10px}
+  .card-acts .details-btn{padding:11px 14px;font-size:14px}
+  .add-mini{width:42px;height:42px;flex:0 0 42px}
+}
