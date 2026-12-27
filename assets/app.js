@@ -1,5 +1,5 @@
 (function(){
-  var P = window.PRODUCTS || [];
+  var P = (window.PRODUCTS || []).filter(function(p){ return p.id !== 'p64'; }); /* p64 = Samsung USB Flash Drive — محذوف بطلبها */
   var WA = 'https://wa.me/967770366311';
   var CATS = [
     {k:'all',  t:'كل المنتجات'},
@@ -57,7 +57,7 @@
         '<img loading="lazy" decoding="async" src="assets/img/' + pr.i + '" alt="' + pr.b + ' ' + pr.m + '">' +
       '</div>' +
       '<div class="body">' +
-        '<div class="eyebrow">' + (EYEBROW[pr.c] || 'منتجات') + '</div>' +
+        '<div class="eyebrow"><b class="br">' + pr.b + '</b><span>' + (EYEBROW[pr.c] || 'منتجات') + '</span></div>' +
         '<div class="model">' + pr.m + '</div>' +
         '<div class="spec">' + specLine + '</div>' +
         priceHtml +
