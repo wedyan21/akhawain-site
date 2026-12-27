@@ -146,8 +146,8 @@
     }).join('');
     $('#mSpecs').innerHTML = rows;
     $('#mBadges').innerHTML = (pr.c === 'used')
-      ? '<span>ضمان المتجر</span><span>فحص كامل</span><span>تنظيف قبل التسليم</span>'
-      : (pr.c === 'new' ? '<span>جديد مختوم</span><span>ضمان الوكيل</span>' : '');
+      ? '<span>فحص وتنظيف مجاناً</span><span>ضمانة شهرين</span>'
+      : (pr.c === 'new' ? '<span>جديد</span><span>ضمان الوكيل</span>' : '');
     var wn = document.getElementById('mWarranty');
     if (wn) { wn.textContent = pr.w || ''; wn.style.display = pr.w ? 'block' : 'none'; }
     $('#mWa').href = waLink(pr);

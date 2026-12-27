@@ -354,3 +354,25 @@ footer ul{list-style:none;display:grid;gap:8px}
 .add-mini{width:38px;height:38px;flex:0 0 38px;border-radius:10px;background:#1b1b21;border:1px solid #2a2a33;
   display:grid;place-items:center;color:#e8e8ee;transition:.2s}
 .add-mini:hover{background:var(--red);border-color:var(--red);color:#fff}
+
+/* ===== Footer v2 — أعمدة منظمة ===== */
+footer{padding:56px 0 26px;border-top:1px solid var(--line);background:rgba(255,255,255,.015)}
+.fgrid{display:grid;grid-template-columns:1fr;gap:30px}
+@media(min-width:860px){.fgrid{grid-template-columns:1.55fr .9fr 1.25fr .95fr;gap:38px;align-items:start}}
+.fcol h4{font-size:13px;letter-spacing:.08em;margin:0 0 16px;color:#fff;opacity:.85;font-weight:700}
+.fcol ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.fcol a{color:var(--muted,#9aa3ad);text-decoration:none;font-size:14.5px;transition:color .18s}
+.fcol a:hover{color:#fff}
+.fabout{font-size:14.5px;line-height:1.85;color:var(--muted,#9aa3ad);margin:0;max-width:34ch}
+.fcontact li{display:flex;align-items:center;gap:9px;font-size:14.5px;color:var(--muted,#9aa3ad)}
+.fcontact svg{width:16px;height:16px;opacity:.7;flex:0 0 auto}
+.fhours li{display:flex;justify-content:space-between;gap:14px;font-size:14.5px;padding-bottom:9px;border-bottom:1px dashed rgba(255,255,255,.09);color:var(--muted,#9aa3ad)}
+.fhours b{color:#fff;font-weight:600}
+.foot-social{margin-top:18px}
+.fbot{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:13px;color:var(--muted,#9aa3ad)}
+@media(max-width:560px){
+ footer{padding:44px 0 22px}
+ .fgrid{gap:26px}
+ .fabout{max-width:none}
+ .fbot{font-size:12.5px}
+}
