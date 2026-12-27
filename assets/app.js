@@ -1,5 +1,7 @@
 (function(){
-  var P = (window.PRODUCTS || []).filter(function(p){ return p.id !== 'p64'; }); /* p64 = Samsung USB Flash Drive — محذوف بطلبها */
+  /* أصناف مخفية: صور منشورات/إعلانات أو بلا صورة منتج حقيقية — تُخفى حتى تتوفر صورة نظيفة */
+  var HIDDEN = {'p64':1,'p73':1,'p74':1,'p75':1,'p77':1,'p78':1,'p79':1,'p120':1,'p121':1,'p122':1,'p123':1};
+  var P = (window.PRODUCTS || []).filter(function(p){ return !HIDDEN[p.id]; });
   var WA = 'https://wa.me/967770366311';
   var CATS = [
     {k:'all',  t:'كل المنتجات'},
