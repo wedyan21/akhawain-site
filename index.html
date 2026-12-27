@@ -124,7 +124,7 @@
       </ul>
     </div>
     <div class="hero-media" data-px="0.12">
-      <video autoplay muted loop playsinline preload="metadata" poster="assets/media/hero-poster-desktop.jpg">
+      <video muted loop playsinline preload="none" poster="assets/media/hero-poster-mobile.jpg" id="heroVid">
         <source src="assets/media/hero-mobile.mp4" type="video/mp4" media="(max-width:760px)">
         <source src="assets/media/hero-desktop.mp4" type="video/mp4">
       </video>
@@ -314,6 +314,16 @@
 <script>
 /* شبكة أمان: لو تعطّل أي سكربت، أظهر الأقسام بدل صفحة فاضية */
 setTimeout(function(){try{var e=document.querySelectorAll('.rv');for(var i=0;i<e.length;i++){e[i].classList.add('in')}}catch(x){}},2500);
+</script>
+<script>
+/* الفيديو يتحمّل فقط على الشاشات الكبيرة وبعد ما تجهز الصفحة */
+(function(){try{
+  var v=document.getElementById('heroVid'); if(!v) return;
+  if(window.matchMedia && window.matchMedia('(max-width:760px)').matches){ v.parentNode.style.display='none'; return; }
+  v.setAttribute('poster','assets/media/hero-poster-desktop.jpg');
+  var go=function(){ try{ v.preload='auto'; var p=v.play(); if(p&&p.catch)p.catch(function(){}); }catch(e){} };
+  if('requestIdleCallback' in window){ requestIdleCallback(go,{timeout:2500}); } else { setTimeout(go,1500); }
+}catch(e){}})();
 </script>
 </body>
 </html>
