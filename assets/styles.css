@@ -376,3 +376,10 @@ footer{padding:56px 0 26px;border-top:1px solid var(--line);background:rgba(255,
  .fabout{max-width:none}
  .fbot{font-size:12.5px}
 }
+
+/* mobile: لا تلصيق لشارة القسم فوق العنوان */
+@media(max-width:760px){
+  .shead .lab{position:static;top:auto;background:none;padding:0;display:block;margin-bottom:6px}
+  .brands{flex-wrap:wrap;gap:8px}
+  .brands .bl{display:none}
+}
