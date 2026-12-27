@@ -76,7 +76,7 @@
 })();
 </script>
 <link rel="preload" href="assets/fonts/NotoKufiArabic-Bold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=4">
+<link rel="stylesheet" href="assets/styles.css?v=5">
 </head>
 <body id="top">
 
@@ -317,20 +317,35 @@
   </aside>
 </div>
 
-<script src="assets/data.js?v=4"></script>
-<script src="assets/app.js?v=4"></script>
+<script src="assets/data.js?v=5"></script>
+<script src="assets/app.js?v=5"></script>
 <script>
 /* شبكة أمان: لو تعطّل أي سكربت، أظهر الأقسام بدل صفحة فاضية */
 setTimeout(function(){try{var e=document.querySelectorAll('.rv');for(var i=0;i<e.length;i++){e[i].classList.add('in')}}catch(x){}},2500);
 </script>
 <script>
-/* الفيديو يتحمّل فقط على الشاشات الكبيرة وبعد ما تجهز الصفحة */
+/* الفيديو: يظهر على الجوال وسطح المكتب، ويبدأ بعد ما تجهز الصفحة (أو عند اللمس على الجوال) */
 (function(){try{
   var v=document.getElementById('heroVid'); if(!v) return;
-  if(window.matchMedia && window.matchMedia('(max-width:760px)').matches){ v.parentNode.style.display='none'; return; }
-  v.setAttribute('poster','assets/media/hero-poster-desktop.jpg');
-  var go=function(){ try{ v.preload='auto'; var p=v.play(); if(p&&p.catch)p.catch(function(){}); }catch(e){} };
-  if('requestIdleCallback' in window){ requestIdleCallback(go,{timeout:2500}); } else { setTimeout(go,1500); }
+  var small = window.matchMedia && window.matchMedia('(max-width:760px)').matches;
+  v.setAttribute('poster', small ? 'assets/media/hero-poster-mobile.jpg' : 'assets/media/hero-poster-desktop.jpg');
+  var started=false;
+  var go=function(){ try{
+    if(started) return; started=true;
+    v.src = small ? 'assets/media/hero-mobile.mp4' : 'assets/media/hero-desktop.mp4';
+    v.preload='auto'; v.load();
+    var p=v.play(); if(p&&p.catch)p.catch(function(){});
+  }catch(e){} };
+  if(small){
+    document.addEventListener('touchstart', go, {once:true, passive:true});
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(en){ en.forEach(function(e){ if(e.isIntersecting){ go(); io.disconnect(); } }); },{threshold:0.2});
+      io.observe(v);
+    }
+    setTimeout(go, 2500);
+  } else {
+    if('requestIdleCallback' in window){ requestIdleCallback(go,{timeout:2500}); } else { setTimeout(go,1200); }
+  }
 }catch(e){}})();
 </script>
 </body>

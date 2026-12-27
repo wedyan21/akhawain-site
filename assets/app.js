@@ -50,7 +50,7 @@
     el.innerHTML =
       '<div class="thumb' + (pr.fit === 'cover' ? ' fill' : '') + '">' +
         (pr.tag ? '<span class="' + tagCls + '">' + pr.tag + '</span>' : '') +
-        '<img loading="lazy" src="assets/img/' + pr.i + '" alt="' + pr.b + ' ' + pr.m + '">' +
+        '<img loading="lazy" decoding="async" src="assets/img/' + pr.i + '" alt="' + pr.b + ' ' + pr.m + '">' +
       '</div>' +
       '<div class="body">' +
         '<div class="brandline">' + pr.b + '</div>' +
@@ -68,6 +68,11 @@
     el.querySelector('.model').addEventListener('click', function(){ openModal(pr); });
     el.querySelector('.model').style.cursor = 'pointer';
     el.querySelector('.thumb img').style.cursor = 'pointer';
+    (function(im, box){
+      var done = function(){ box.classList.add('loaded'); };
+      if(im.complete && im.naturalWidth) done(); else im.addEventListener('load', done, {once:true});
+      im.addEventListener('error', done, {once:true});
+    })(el.querySelector('.thumb img'), el.querySelector('.thumb'));
     return el;
   }
 
@@ -85,6 +90,11 @@
       return;
     }
     list.slice(0, state.shown).forEach(function(pr){ grid.appendChild(card(pr)); });
+    /* أول ٤ صور تُحمَّل فوراً حتى لا تظهر بطاقات فارغة على الشبكات البطيئة */
+    [].slice.call(grid.querySelectorAll('.thumb img')).slice(0,4).forEach(function(im){
+      im.loading = 'eager';
+      if ('fetchPriority' in im) im.fetchPriority = 'high';
+    });
     moreBtn.parentNode.style.display = (list.length > state.shown) ? 'flex' : 'none';
   }
 
