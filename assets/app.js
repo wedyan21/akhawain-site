@@ -48,7 +48,7 @@
     var tagCls = (pr.c === 'new') ? 'tag' : 'tag soft';
     var cartSvg = '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM6.2 6l1.2 6.4A2 2 0 0 0 9.4 14h7.8a2 2 0 0 0 2-1.6L20.6 6H6.2Z"/></svg>';
     el.innerHTML =
-      '<div class="thumb">' +
+      '<div class="thumb' + (pr.fit === 'cover' ? ' fill' : '') + '">' +
         (pr.tag ? '<span class="' + tagCls + '">' + pr.tag + '</span>' : '') +
         '<img loading="lazy" src="assets/img/' + pr.i + '" alt="' + pr.b + ' ' + pr.m + '">' +
       '</div>' +
