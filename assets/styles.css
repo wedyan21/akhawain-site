@@ -511,3 +511,28 @@ footer{padding:56px 0 26px;border-top:1px solid var(--line);background:rgba(255,
 @media (prefers-reduced-motion: reduce){
   .thumb::before{animation:none;display:none}
 }
+
+/* ================= v5 — بطاقات فاتحة تُظهر المنتجات ================= */
+.card{background:linear-gradient(180deg,#ffffff,#f2f4f7);border:1px solid rgba(255,255,255,.12);
+  color:#15161a;box-shadow:0 10px 26px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.9)}
+.card .thumb{background:radial-gradient(circle at 50% 52%,#ffffff 0%,#f4f6f9 62%,#e9edf3 100%)}
+.card .thumb::before{background:linear-gradient(100deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.05) 48%,rgba(0,0,0,0) 66%)}
+.card .body{padding:14px}
+.card .brandline{color:#c8101c}
+.card .model{color:#141519}
+.card .price{color:#0e0f13}
+.card .price small{color:#6c7480}
+.card .price.ask{color:#8a2b33}
+.card .details-btn{background:#fff;border:1px solid rgba(200,16,28,.45);color:#b3121c}
+.card .details-btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.card .add-mini{background:#eceef3;border:1px solid #dde1e8;color:#3a3f47}
+.card .add-mini:hover{background:var(--red);border-color:var(--red);color:#fff}
+.card::after{background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.55) 50%,transparent 60%);mix-blend-mode:soft-light}
+.card:hover{box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 0 1px rgba(216,31,42,.55);border-color:rgba(216,31,42,.45)}
+.card .tag{box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.card .tag.soft{background:#2b2d33;color:#fff}
+.card .pbadges span{color:#8a2b33;background:rgba(216,31,42,.08);border-color:rgba(216,31,42,.25)}
+/* المودال يبقى داكناً */
+@media (max-width:760px){
+  .card{background:linear-gradient(180deg,#ffffff,#f1f3f7)}
+}

@@ -56,7 +56,6 @@
         '<div class="brandline">' + pr.b + '</div>' +
         '<div class="model">' + pr.m + '</div>' +
         priceHtml +
-        (pr.c === 'used' ? '<div class="pbadges mini"><span>ضمان المتجر</span><span>مفحوص</span><span>منظّف</span></div>' : '') +
         '<div class="card-acts">' +
           '<button class="details-btn" type="button" data-det="' + pr.id + '">التفاصيل</button>' +
           '<button class="add-mini" type="button" data-add="' + pr.id + '" aria-label="أضف للسلة">' + cartSvg + '</button>' +
@@ -156,7 +155,7 @@
     }).join('');
     $('#mSpecs').innerHTML = rows;
     $('#mBadges').innerHTML = (pr.c === 'used')
-      ? '<span>فحص وتنظيف مجاناً</span><span>ضمانة شهرين</span>'
+      ? '<span>ضمان شهرين — تنظيف وفحص مجاني</span>'
       : (pr.c === 'new' ? '<span>جديد</span><span>ضمان الوكيل</span>' : '');
     var wn = document.getElementById('mWarranty');
     if (wn) { wn.textContent = pr.w || ''; wn.style.display = pr.w ? 'block' : 'none'; }

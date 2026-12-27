@@ -1125,8 +1125,7 @@ window.PRODUCTS=[
 "c": "aio",
 "i": "aio/lenovo-m910z-aio.webp",
 "tag": "مكتبي",
-"id": "p70",
-"fit": "cover"
+"id": "p70"
 },
 {
 "b": "HP",
@@ -1627,8 +1626,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/epson-l3350.webp",
 "tag": "طابعات",
-"id": "p115",
-"fit": "cover"
+"id": "p115"
 },
 {
 "b": "INDEX",
@@ -1639,8 +1637,7 @@ window.PRODUCTS=[
 "c": "power",
 "i": "power/index-nxt-battery.webp",
 "tag": "بطاريات",
-"id": "p116",
-"fit": "cover"
+"id": "p116"
 },
 {
 "b": "INDEX",
@@ -1651,8 +1648,7 @@ window.PRODUCTS=[
 "c": "power",
 "i": "power/index-nxt-battery.webp",
 "tag": "بطاريات",
-"id": "p117",
-"fit": "cover"
+"id": "p117"
 },
 {
 "b": "INDEX",
@@ -1663,8 +1659,7 @@ window.PRODUCTS=[
 "c": "power",
 "i": "power/index-nxt-battery.webp",
 "tag": "بطاريات",
-"id": "p118",
-"fit": "cover"
+"id": "p118"
 },
 {
 "b": "INDEX",
@@ -1673,10 +1668,9 @@ window.PRODUCTS=[
 "s": ["بطارية أنبوبية (Tubular)", "100 أمبير"],
 "p": 180,
 "c": "power",
-"i": "power/index-nxt-battery.webp",
+"i": "power/index-150.webp",
 "tag": "بطاريات",
-"id": "p119",
-"fit": "cover"
+"id": "p119"
 },
 {
 "b": "INDEX",
@@ -1685,7 +1679,7 @@ window.PRODUCTS=[
 "s": ["بطارية جل (AGM)", "75 أمبير"],
 "p": 127,
 "c": "power",
-"i": "power/agm-battery.webp",
+"i": "power/index-100.webp",
 "tag": "بطاريات",
 "id": "p120",
 "fit": "cover"
