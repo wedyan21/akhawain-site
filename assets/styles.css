@@ -573,3 +573,196 @@ footer{padding:56px 0 26px;border-top:1px solid var(--line);background:rgba(255,
   .card-acts .details-btn{padding:11px 14px;font-size:14px}
   .add-mini{width:42px;height:42px;flex:0 0 42px}
 }
+
+/* ================= v11 — هيكل متجر احترافي (مرجع الترتيب: ultratech) ================= */
+:root{--ink:#14161a;--ink2:#5d636c;--line2:#e6e9ee;--soft:#f6f7f9}
+body{background:#fff;color:var(--ink)}
+
+/* 1) الشريط العلوي */
+.topbar{background:#0c0c0f;color:#c6ccd4;font-size:12.5px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:34px;min-height:34px}
+.topbar .tb-side{display:flex;align-items:center;gap:16px;white-space:nowrap;overflow:hidden}
+.topbar .tb-side span{overflow:hidden;text-overflow:ellipsis}
+.topbar a{color:#e8ebef;text-decoration:none}
+.topbar a:hover{color:#fff}
+@media(max-width:760px){.topbar .tb-end span{display:none}.topbar{font-size:11.5px}}
+
+/* 2) الهيدر */
+.hdr{background:#fff;border-bottom:1px solid var(--line2);backdrop-filter:none;-webkit-backdrop-filter:none}
+.hdr .wrap.hdr-row{display:flex;align-items:center;gap:18px;height:78px;position:static}
+.hdr .brand b{color:var(--ink);font-size:15.5px}
+.hdr .brand small{color:#7d838d}
+.hsearch{flex:1;max-width:540px;position:relative;margin-inline-start:8px}
+.hsearch input{width:100%;height:44px;border:1px solid var(--line2);background:#f4f6f8;border-radius:10px;
+  padding:0 44px 0 16px;font-size:14.5px;color:var(--ink);outline:none;font-family:inherit}
+.hsearch input::placeholder{color:#9aa0aa}
+.hsearch input:focus{border-color:#d81f2a;background:#fff}
+.hsearch svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;fill:#9aa0aa;pointer-events:none}
+.hdr-acts{display:flex;align-items:center;gap:10px;margin-inline-start:auto}
+.hdr-cart{position:relative;width:44px;height:44px;border-radius:10px;border:1px solid var(--line2);background:#fff;
+  display:grid;place-items:center;cursor:pointer;padding:0}
+.hdr-cart svg{width:21px;height:21px;fill:var(--ink)}
+.hdr-cart b{position:absolute;top:-7px;inset-inline-start:-7px;min-width:20px;height:20px;border-radius:999px;
+  background:#d81f2a;color:#fff;font-size:11.5px;font-weight:700;display:none;place-items:center;padding:0 5px;line-height:1}
+.hdr-cart b.has{display:grid}
+.hdr-wa{background:#d81f2a;color:#fff;border-radius:10px;padding:12px 18px;font-weight:700;font-size:14px;white-space:nowrap}
+.hdr-wa:hover{background:#b3121c}
+.nav{margin:0;gap:24px;font-size:14.5px;padding:0 0 10px}
+.nav a{color:#3d434c}
+.nav a:hover{color:#d81f2a}
+.nav a::after{background:#d81f2a}
+.nav .nav-cta{display:none}
+@media(max-width:899px){
+  .hdr .wrap.hdr-row{height:auto;flex-wrap:wrap;padding:10px 0 8px;gap:10px}
+  .hsearch{order:3;flex:1 1 100%;max-width:none;margin:0}
+  .hdr-wa{display:none}
+  .nav{display:none;flex-direction:column;gap:2px;padding:6px 0 12px;border-top:1px solid var(--line2)}
+  .hdr.open .nav{display:flex}
+  .nav a{padding:11px 2px;border-bottom:1px solid #f1f3f6}
+  .menu-btn{display:grid}
+}
+
+/* 3) شريط التصنيفات */
+.catnav{background:#fff;border-bottom:1px solid var(--line2);position:sticky;top:0;z-index:59}
+.catnav .wrap{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;align-items:center;height:50px}
+.catnav .wrap::-webkit-scrollbar{display:none}
+.catnav a{white-space:nowrap;font-size:14px;color:#4b515a;font-weight:600;padding:15px 0;position:relative}
+.catnav a:hover{color:#d81f2a}
+.catnav a.on{color:#d81f2a}
+.catnav a.on::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:#d81f2a}
+@media(max-width:899px){.catnav .wrap{height:46px;gap:18px}.catnav a{font-size:13.5px;padding:13px 0}}
+
+/* 4) الهيرو يبقى داكناً (هوية الأخوين) */
+.hero{background:#0a0a0d}
+.hero-feats{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 0;padding:18px 0 0;
+  border-top:1px solid rgba(255,255,255,.12)}
+.hero-feats li{display:grid;gap:3px}
+.hero-feats b{color:#fff;font-size:13.5px;font-weight:700}
+.hero-feats span{color:#9aa1ab;font-size:12.5px}
+@media(max-width:760px){.hero-feats{grid-template-columns:1fr;gap:10px;margin-top:20px}.hero-feats li{display:flex;gap:8px;align-items:baseline}.hero-feats span{font-size:12px}}
+
+/* 5) الأقسام الفاتحة */
+.band-cats,.band-feat,.band-faq{background:#fff;padding:58px 0}
+.band-cats{background:var(--soft)}
+.band-dark{background:#fff}
+.band-dark::before,.band-diag::before{display:none}
+.band-dark .shead h2,.band-cats .shead h2,.band-feat .shead h2,.band-faq .shead h2{color:var(--ink)}
+.band-dark .shead p,.band-cats .shead p,.band-feat .shead p{color:var(--ink2)}
+.band-dark .shead .lab,.band-cats .shead .lab,.band-feat .shead .lab,.band-faq .shead .lab{color:#d81f2a;background:none;position:static;padding:0}
+@media(max-width:760px){.band-cats,.band-feat,.band-faq{padding:40px 0}}
+
+/* بطاقات الأقسام */
+.catcards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.catcard{display:block;background:#fff;border:1px solid var(--line2);border-radius:12px;padding:22px 20px;text-decoration:none;
+  transition:.2s;position:relative;overflow:hidden}
+.catcard:hover{border-color:#d81f2a;box-shadow:0 14px 30px rgba(20,22,26,.09);transform:translateY(-2px)}
+.catcard .cn{display:block;font-size:11.5px;font-weight:800;letter-spacing:.12em;color:#d81f2a;margin-bottom:8px}
+.catcard h3{font-family:'Kufi';font-size:17.5px;color:var(--ink);margin:0 0 6px;line-height:1.35}
+.catcard p{color:var(--ink2);font-size:13px;margin:0 0 14px;line-height:1.7}
+.catcard .go{color:#d81f2a;font-size:13px;font-weight:700}
+.all-link{color:#d81f2a;font-weight:700;font-size:14px;white-space:nowrap}
+@media(max-width:899px){.catcards{grid-template-columns:repeat(2,1fr);gap:12px}.catcard{padding:16px 14px}.catcard h3{font-size:15.5px}.catcard p{font-size:12px;margin-bottom:10px}}
+@media(max-width:420px){.catcards{grid-template-columns:1fr}}
+
+/* شبكة المختارات */
+.feat-grid{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1100px){.feat-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.feat-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* 6) أدوات التصفية — فاتحة */
+.filters button{background:#fff;border:1px solid var(--line2);color:#4b515a;font-weight:700;font-size:13.5px}
+.filters button.on{background:#d81f2a;border-color:#d81f2a;color:#fff}
+.brands .bchip{background:#fff;border:1px solid var(--line2);color:#4b515a}
+.brands .bchip.on{background:#14161a;border-color:#14161a;color:#fff}
+.brands .bl{color:#8a9099}
+
+/* 7) بطاقة المنتج — بيضاء بحدود ناعمة مثل مرجع الترتيب */
+.card{background:#fff;border:1px solid var(--line2);border-radius:12px;box-shadow:none;color:var(--ink);overflow:hidden}
+.card::after{display:none}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(20,22,26,.10);border-color:#cfd5de}
+.card .thumb{background:#fff;border-bottom:1px solid #f0f2f5;padding:10px;aspect-ratio:1/1}
+.card .thumb::before{background:linear-gradient(100deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.045) 48%,rgba(0,0,0,0) 66%)}
+.card .thumb img{filter:none;object-fit:contain}
+.card .body{padding:14px 14px 16px;display:flex;flex-direction:column;flex:1}
+.card .eyebrow{font-size:11.5px;color:#8a9099;margin:0 0 6px}
+.card .model{font-family:'Kufi';font-size:14.5px;color:var(--ink);line-height:1.45;margin:0 0 6px;min-height:42px}
+.card .spec{font-size:12px;color:#6b727b;line-height:1.65;margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .price{color:var(--ink);font-size:19px;font-weight:800;margin:auto 0 10px;font-family:'Kufi'}
+.card .price small{color:#8a9099;font-weight:600;font-size:12px}
+.card .price.ask{color:#b3121c;font-size:14.5px}
+.card-acts{display:grid;gap:7px;margin:0}
+.add-btn{width:100%;background:#fff;border:1px solid #d7dbe2;border-radius:9px;padding:11px 10px;font-size:13px;
+  font-weight:700;color:#2b3038;font-family:inherit;cursor:pointer;transition:.18s}
+.add-btn b{color:#d81f2a;font-weight:800}
+.add-btn:hover{background:#d81f2a;border-color:#d81f2a;color:#fff}
+.add-btn:hover b{color:#fff}
+.card .details-btn{background:none;border:0;color:#8a9099;font-size:12px;padding:4px 0;cursor:pointer;text-decoration:underline;font-family:inherit}
+.card .details-btn:hover{background:none;color:#d81f2a}
+.card .tag{background:#14161a;color:#fff;font-size:11px;border-radius:6px;padding:4px 9px;top:8px;inset-inline-start:8px}
+.card .tag.soft{background:#eceef3;color:#3a3f47}
+@media(max-width:760px){
+  .card .thumb{padding:8px}
+  .card .body{padding:12px 13px 14px}
+  .card .model{font-size:15px;min-height:0}
+  .card .price{font-size:18px}
+  .add-btn{padding:12px 10px;font-size:13.5px}
+}
+
+/* 8) الأسئلة الشائعة */
+.faq{display:grid;gap:0;border-top:1px solid var(--line2)}
+.faq details{border-bottom:1px solid var(--line2)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 0;font-size:15.5px;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:#d81f2a;font-size:20px;font-weight:700;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 18px;color:var(--ink2);font-size:14px;line-height:1.9;max-width:80ch}
+
+/* 9) الفوتر — فاتح بمنظم */
+footer{background:#f6f7f9;border-top:1px solid var(--line2);color:var(--ink2);padding:52px 0 24px}
+footer .brand b{color:var(--ink)}
+footer h4,.fcol h4{color:#8a9099;font-size:12px;letter-spacing:.1em;font-weight:800;margin:0 0 16px;font-family:inherit}
+.fcol a{color:#3d434c}
+.fcol a:hover{color:#d81f2a}
+.fabout{color:var(--ink2)}
+.fcontact li{color:var(--ink2)}
+.fhours b{color:var(--ink)}
+.fhours li{border-bottom-color:#e6e9ee;color:var(--ink2)}
+.fbot{border-top:1px solid var(--line2);color:#8a9099;margin-top:34px}
+.soc{color:#4b515a}
+.soc:hover{color:#d81f2a}
+
+/* ================= v12 — إصلاحات ================= */
+.hero h1,.hero h1 em{color:#fff}
+.hero h1 em{color:#ff4d57}
+.hero p{color:#b9c0c9}
+#products{background:#fff!important}
+#products::before,#services::before{display:none!important}
+#products .shead h2,#products .shead p{color:var(--ink)}
+#products .shead p{color:var(--ink2)}
+.brands{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.brands::-webkit-scrollbar{display:none}
+.brands .bchip{white-space:nowrap}
+#services .shead h2,#services .shead p{color:#fff}
+#services .svc article h3{color:#fff}
+
+/* ================= v13 — سلة واضحة + ترتيب الهيرو على الجوال ================= */
+.cart-panel{color:#e9ecf1}
+.cart-panel h3,.cart-tot span,.cart-tot b{color:#fff}
+.cart-items .price,.cart-items b,.cart-items strong{color:#fff}
+.cart-panel .order-btn,.cart-panel .order-btn *{color:#fff}
+.cart-panel .cart-clear{color:#ff8a90}
+.cart-items .ci-name,.cart-items .nm{color:#fff}
+@media(max-width:899px){.hero-in{order:1}.hero-media{order:2}}
+
+/* ================= v14 — نص المودال واضح على الخلفية الداكنة ================= */
+.sheet{color:#e9ecf1}
+.sheet h3{color:#fff}
+.sheet .num2{color:#9aa3ad}
+.sheet .price{color:#fff}
+.sheet .price small{color:#9aa3ad}
+.sheet .brandline{color:#ff6b74}
+.sheet .spec-table div span:first-child{color:#9aa3ad}
+.sheet .spec-table div span:last-child{color:#fff}
+.sheet .pbadges.modal-badges span{color:#ffb3b7;background:rgba(216,31,42,.16);border-color:rgba(216,31,42,.35)}
+.sheet .wnote{color:#ffd0d3}

@@ -2,6 +2,7 @@
   var P = window.PRODUCTS || [];
   var WA = 'https://wa.me/967770366311';
   var CATS = [
+    {k:'all',  t:'كل المنتجات'},
     {k:'new',  t:'لابتوبات جديدة'},
     {k:'used', t:'لابتوبات مستخدمة'},
     {k:'acc',  t:'إكسسوارات'},
@@ -11,11 +12,12 @@
   var BRAND_ORDER = ['HP','Dell','Lenovo','ASUS','MSI','Acer'];
   function catOf(pr){ return pr.c; }
   function inCat(pr, k){
+    if(k === 'all') return true;
     if(k === 'comp') return pr.c === 'aio' || pr.c === 'desktop';
     return pr.c === k;
   }
   function brandRank(b){ var i = BRAND_ORDER.indexOf(b); return i < 0 ? 99 : i; }
-  var state = {cat:'new', brand:'all', q:'', shown:24};
+  var state = {cat:'all', brand:'all', q:'', shown:24};
   var $ = function(s){ return document.querySelector(s); };
   var grid = $('#grid'), filters = $('#filters'), brands = $('#brands'), qEl = $('#q'), moreBtn = $('#moreBtn');
 
@@ -47,22 +49,26 @@
       : '<div class="price ask">السعر عند الطلب</div>';
     var tagCls = (pr.c === 'new') ? 'tag' : 'tag soft';
     var cartSvg = '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM6.2 6l1.2 6.4A2 2 0 0 0 9.4 14h7.8a2 2 0 0 0 2-1.6L20.6 6H6.2Z"/></svg>';
+    var EYEBROW = {new:'لابتوبات جديدة', used:'لابتوبات مستعملة', acc:'إكسسوارات', power:'بطاريات وطاقة', comp:'كمبيوترات ومحطات عمل', aio:'كمبيوترات الكل في واحد', desktop:'كمبيوترات مكتبية'};
+    var specLine = (pr.s || []).slice(0,3).join(' • ');
     el.innerHTML =
       '<div class="thumb' + (pr.fit === 'cover' ? ' fill' : '') + '">' +
         (pr.tag ? '<span class="' + tagCls + '">' + pr.tag + '</span>' : '') +
         '<img loading="lazy" decoding="async" src="assets/img/' + pr.i + '" alt="' + pr.b + ' ' + pr.m + '">' +
       '</div>' +
       '<div class="body">' +
-        '<div class="brandline">' + pr.b + '</div>' +
+        '<div class="eyebrow">' + (EYEBROW[pr.c] || 'منتجات') + '</div>' +
         '<div class="model">' + pr.m + '</div>' +
+        '<div class="spec">' + specLine + '</div>' +
         priceHtml +
         '<div class="card-acts">' +
+          '<button class="add-btn" type="button" data-add="' + pr.id + '">أضف إلى طلب عرض السعر <b>＋</b></button>' +
           '<button class="details-btn" type="button" data-det="' + pr.id + '">التفاصيل</button>' +
-          '<button class="add-mini" type="button" data-add="' + pr.id + '" aria-label="أضف للسلة">' + cartSvg + '</button>' +
         '</div>' +
       '</div>';
     el.querySelector('[data-det]').addEventListener('click', function(ev){ ev.stopPropagation(); openModal(pr); });
     el.querySelector('[data-add]').addEventListener('click', function(ev){ ev.stopPropagation(); addToCart(pr.id); });
+    var mini = el.querySelector('.add-mini'); if (mini) mini.addEventListener('click', function(ev){ ev.stopPropagation(); addToCart(pr.id); });
     el.querySelector('.thumb img').addEventListener('click', function(){ openModal(pr); });
     el.querySelector('.model').addEventListener('click', function(){ openModal(pr); });
     el.querySelector('.model').style.cursor = 'pointer';
@@ -106,7 +112,7 @@
       b.type = 'button';
       b.className = (state.cat === c.k ? 'on' : '');
       b.setAttribute('role','tab');
-      b.textContent = c.t + ' (' + n + ')';
+      b.textContent = c.t;
       b.addEventListener('click', function(){
         state.cat = c.k; state.brand = 'all'; state.shown = 24; renderFilters(); renderBrands(); render();
       });
@@ -125,7 +131,7 @@
     var all = document.createElement('button');
     all.type = 'button';
     all.className = 'bchip' + (state.brand === 'all' ? ' on' : '');
-    all.textContent = 'كل الماركات (' + pool.length + ')';
+    all.textContent = 'كل الماركات';
     all.addEventListener('click', function(){ state.brand = 'all'; state.shown = 24; renderBrands(); render(); });
     brands.appendChild(all);
     list.forEach(function(br){
@@ -133,7 +139,7 @@
       var el = document.createElement('button');
       el.type = 'button';
       el.className = 'bchip' + (state.brand === br ? ' on' : '');
-      el.textContent = br + ' (' + n + ')';
+      el.textContent = br;
       el.addEventListener('click', function(){ state.brand = br; state.shown = 24; renderBrands(); render(); });
       brands.appendChild(el);
     });
@@ -320,6 +326,38 @@
     document.addEventListener('touchstart', tryPlay, { once: true, passive: true });
     document.addEventListener('visibilitychange', function(){ if (!document.hidden) tryPlay(); });
   })();
+
+  /* ---------- ربط أقسام الواجهة (شريط التصنيفات + بطاقات الأقسام) ---------- */
+  function goCat(k){
+    state.cat = k; state.brand = 'all'; state.shown = 24;
+    renderFilters(); renderBrands(); render(); syncCatNav();
+    var t = document.getElementById('products');
+    if (t) t.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  function syncCatNav(){
+    [].forEach.call(document.querySelectorAll('[data-cat]'), function(el){
+      el.classList.toggle('on', el.getAttribute('data-cat') === state.cat);
+    });
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-cat]') : null;
+    if (!b) return;
+    e.preventDefault();
+    goCat(b.getAttribute('data-cat'));
+  });
+  function renderFeatured(){
+    var box = document.getElementById('featGrid');
+    if (!box) return;
+    var picks = ['p69','p01','p04','p110'];
+    var list = picks.map(byId).filter(Boolean);
+    if (list.length < 4) {
+      list = P.filter(function(p){ return p.p && p.c === 'new'; }).slice(0,4);
+    }
+    box.innerHTML = '';
+    list.forEach(function(pr){ box.appendChild(card(pr)); });
+  }
+  renderFeatured();
+  syncCatNav();
 
   renderFilters();
   renderBrands();
