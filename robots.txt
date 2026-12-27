@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/fonts/
+
+Sitemap: https://luminous-panda-ac1bfc.netlify.app/sitemap.xml
