@@ -1158,8 +1158,7 @@ window.PRODUCTS=[
 "c": "used",
 "i": "laptops/hp-zbook-15-g5.webp",
 "tag": "مستعمل",
-"id": "p73",
-"fit": "cover"
+"id": "p73"
 },
 {
 "b": "HP",
@@ -1170,8 +1169,7 @@ window.PRODUCTS=[
 "c": "used",
 "i": "laptops/hp-zbook-15-g4.webp",
 "tag": "مستعمل",
-"id": "p74",
-"fit": "cover"
+"id": "p74"
 },
 {
 "b": "HP",
@@ -1182,8 +1180,7 @@ window.PRODUCTS=[
 "c": "used",
 "i": "laptops/hp-zbook-15-g3.webp",
 "tag": "مستعمل",
-"id": "p75",
-"fit": "cover"
+"id": "p75"
 },
 {
 "b": "Lenovo",
@@ -1205,8 +1202,7 @@ window.PRODUCTS=[
 "c": "desktop",
 "i": "desktops/lenovo-thinkcentre-p330.webp",
 "tag": "مكتبي",
-"id": "p77",
-"fit": "cover"
+"id": "p77"
 },
 {
 "b": "Lenovo",
@@ -1217,8 +1213,7 @@ window.PRODUCTS=[
 "c": "desktop",
 "i": "desktops/lenovo-thinkcentre-m910s.webp",
 "tag": "مكتبي",
-"id": "p78",
-"fit": "cover"
+"id": "p78"
 },
 {
 "b": "Lenovo",
@@ -1229,8 +1224,7 @@ window.PRODUCTS=[
 "c": "desktop",
 "i": "desktops/lenovo-thinkcentre-m900.webp",
 "tag": "مكتبي",
-"id": "p79",
-"fit": "cover"
+"id": "p79"
 },
 {
 "b": "Meetion",
@@ -1681,8 +1675,7 @@ window.PRODUCTS=[
 "c": "power",
 "i": "power/index-100.webp",
 "tag": "بطاريات",
-"id": "p120",
-"fit": "cover"
+"id": "p120"
 },
 {
 "b": "INDEX",
@@ -1693,8 +1686,7 @@ window.PRODUCTS=[
 "c": "power",
 "i": "power/agm-battery.webp",
 "tag": "بطاريات",
-"id": "p121",
-"fit": "cover"
+"id": "p121"
 },
 {
 "b": "INDEX",
@@ -1705,8 +1697,7 @@ window.PRODUCTS=[
 "c": "power",
 "i": "power/agm-battery.webp",
 "tag": "بطاريات",
-"id": "p122",
-"fit": "cover"
+"id": "p122"
 },
 {
 "b": "INDEX",
@@ -1717,7 +1708,6 @@ window.PRODUCTS=[
 "c": "power",
 "i": "power/agm-battery.webp",
 "tag": "بطاريات",
-"id": "p123",
-"fit": "cover"
+"id": "p123"
 }
 ];
