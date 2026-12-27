@@ -55,7 +55,7 @@
     var specLine = (pr.s || []).slice(0,3).join(' • ');
     el.innerHTML =
       '<div class="thumb' + (pr.fit === 'cover' ? ' fill' : '') + '">' +
-        (pr.tag ? '<span class="' + tagCls + '">' + pr.tag + '</span>' : '') +
+        (pr.tag && pr.c === 'new' ? '<span class="' + tagCls + '">' + pr.tag + '</span>' : '') +
         '<img loading="lazy" decoding="async" src="assets/img/' + pr.i + '" alt="' + pr.b + ' ' + pr.m + '">' +
       '</div>' +
       '<div class="body">' +
