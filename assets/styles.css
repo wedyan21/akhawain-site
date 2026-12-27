@@ -390,3 +390,75 @@ footer{padding:56px 0 26px;border-top:1px solid var(--line);background:rgba(255,
 .thumb.fill .tag{background:rgba(8,8,10,.82)}
 /* شارة الحالة داخل الحدود وواضحة */
 .card .tag{top:10px;inset-inline-start:10px;border-radius:8px;padding:5px 10px;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+
+/* ================= v3 — واجهة تفاعلية: عمق + زجاج + عناصر طافية ================= */
+/* خلفية متغيرة العمق داخل الهيرو */
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.hero-bg .orb{position:absolute;border-radius:50%;display:block;will-change:transform}
+.hero-bg .o1{width:62vw;height:62vw;max-width:760px;max-height:760px;inset-inline-end:-14%;top:-24%;
+  background:radial-gradient(circle at 50% 50%,rgba(216,31,42,.42),rgba(216,31,42,.10) 45%,transparent 68%);
+  animation:orbA 24s ease-in-out infinite alternate}
+.hero-bg .o2{width:52vw;height:52vw;max-width:640px;max-height:640px;inset-inline-start:-16%;bottom:-30%;
+  background:radial-gradient(circle at 50% 50%,rgba(163,18,28,.38),rgba(109,10,18,.10) 48%,transparent 70%);
+  animation:orbB 30s ease-in-out infinite alternate}
+.hero-bg .o3{width:34vw;height:34vw;max-width:420px;max-height:420px;inset-inline-start:38%;top:6%;
+  background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.10),transparent 66%);
+  animation:orbC 19s ease-in-out infinite alternate}
+@keyframes orbA{to{transform:translate3d(-5%,7%,0) scale(1.12)}}
+@keyframes orbB{to{transform:translate3d(6%,-6%,0) scale(1.08)}}
+@keyframes orbC{to{transform:translate3d(-7%,-9%,0) scale(1.18)}}
+/* شبكة خفيفة تعطي إحساس العمق */
+.hero-bg .hgrid{position:absolute;inset:0;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(120% 90% at 70% 10%,#000 0%,transparent 72%);
+          mask-image:radial-gradient(120% 90% at 70% 10%,#000 0%,transparent 72%)}
+.hero .hero-in,.hero .hero-media,.hero .hfloats{position:relative;z-index:2}
+
+/* عناصر طافية فوق صورة الهيرو */
+.hfloats{position:absolute;inset:0;pointer-events:none}
+.fchip{position:absolute;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:14px;
+  font-size:13px;font-weight:700;color:#fff;white-space:nowrap;
+  background:rgba(18,18,22,.62);border:1px solid rgba(255,255,255,.16);
+  -webkit-backdrop-filter:blur(12px) saturate(1.15);backdrop-filter:blur(12px) saturate(1.15);
+  box-shadow:0 16px 38px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.14);
+  opacity:0;animation:chipIn .8s cubic-bezier(.2,.7,.2,1) forwards}
+.fchip i{font-style:normal;color:#ff6b74;font-size:14px;line-height:1}
+.fchip.f1{inset-inline-end:6%;top:16%;animation-delay:.55s}
+.fchip.f2{inset-inline-start:4%;top:38%;animation-delay:.72s}
+.fchip.f3{inset-inline-end:12%;bottom:12%;animation-delay:.9s}
+@keyframes chipIn{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: no-preference){
+  .fchip.f1{animation:chipIn .8s cubic-bezier(.2,.7,.2,1) .55s forwards,floaty 7.5s ease-in-out 1.4s infinite}
+  .fchip.f2{animation:chipIn .8s cubic-bezier(.2,.7,.2,1) .72s forwards,floaty 8.6s ease-in-out 1.7s infinite reverse}
+  .fchip.f3{animation:chipIn .8s cubic-bezier(.2,.7,.2,1) .9s forwards,floaty 9.4s ease-in-out 1.9s infinite}
+  @keyframes floaty{0%{transform:translateY(0)}50%{transform:translateY(-9px)}100%{transform:translateY(0)}}
+}
+@media (max-width:899px){ .hfloats{display:none} }
+
+/* بطاقات زجاجية */
+.card{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.022));
+  border:1px solid rgba(255,255,255,.10);position:relative}
+.card .thumb{background:radial-gradient(circle at 50% 58%,rgba(216,31,42,.10),rgba(12,12,16,.96) 72%)}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.16) 50%,transparent 62%);
+  transform:translateX(-120%);transition:transform .75s cubic-bezier(.22,.7,.2,1)}
+.card:hover::after{transform:translateX(120%)}
+.card:hover{border-color:rgba(216,31,42,.55)}
+.ccard,.svc article{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
+  border:1px solid rgba(255,255,255,.10);border-radius:16px}
+.svc article{border-radius:16px;padding:22px}
+.tools .search input,.filters button,.brands .bchip{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10)}
+@media (min-width:761px){
+  .card,.ccard,.svc article{-webkit-backdrop-filter:blur(12px) saturate(1.15);backdrop-filter:blur(12px) saturate(1.15)}
+}
+@media (max-width:760px){
+  .card{background:rgba(22,22,27,.94)}
+  .card::after{display:none}
+  .hero-bg .hgrid{opacity:.32}
+}
+@media (prefers-reduced-motion: reduce){
+  .hero-bg .orb,.fchip{animation:none!important;opacity:1!important;transform:none!important}
+  .card::after{display:none}
+}

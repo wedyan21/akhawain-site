@@ -1137,8 +1137,7 @@ window.PRODUCTS=[
 "c": "used",
 "i": "laptops/hp-zbook-firefly-15-g8.webp",
 "tag": "مستعمل",
-"id": "p71",
-"fit": "cover"
+"id": "p71"
 },
 {
 "b": "HP",
@@ -1149,8 +1148,7 @@ window.PRODUCTS=[
 "c": "used",
 "i": "laptops/hp-zbook-15-g6.webp",
 "tag": "مستعمل",
-"id": "p72",
-"fit": "cover"
+"id": "p72"
 },
 {
 "b": "HP",
@@ -1197,8 +1195,7 @@ window.PRODUCTS=[
 "c": "desktop",
 "i": "desktops/lenovo-thinkstation-p520.webp",
 "tag": "مكتبي",
-"id": "p76",
-"fit": "cover"
+"id": "p76"
 },
 {
 "b": "Lenovo",
@@ -1245,8 +1242,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-mk12.webp",
 "tag": "ملحقات",
-"id": "p80",
-"fit": "cover"
+"id": "p80"
 },
 {
 "b": "Meetion",
@@ -1257,8 +1253,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-mk14.webp",
 "tag": "ملحقات",
-"id": "p81",
-"fit": "cover"
+"id": "p81"
 },
 {
 "b": "Meetion",
@@ -1269,8 +1264,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-mk008-pro.webp",
 "tag": "ملحقات",
-"id": "p82",
-"fit": "cover"
+"id": "p82"
 },
 {
 "b": "Meetion",
@@ -1281,8 +1275,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-mk006-pro.webp",
 "tag": "ملحقات",
-"id": "p83",
-"fit": "cover"
+"id": "p83"
 },
 {
 "b": "Meetion",
@@ -1293,8 +1286,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-btk001.webp",
 "tag": "ملحقات",
-"id": "p84",
-"fit": "cover"
+"id": "p84"
 },
 {
 "b": "Meetion",
@@ -1305,8 +1297,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-btk002.webp",
 "tag": "ملحقات",
-"id": "p85",
-"fit": "cover"
+"id": "p85"
 },
 {
 "b": "Meetion",
@@ -1317,8 +1308,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-wk330.webp",
 "tag": "ملحقات",
-"id": "p86",
-"fit": "cover"
+"id": "p86"
 },
 {
 "b": "Meetion",
@@ -1329,8 +1319,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-c230.webp",
 "tag": "ملحقات",
-"id": "p87",
-"fit": "cover"
+"id": "p87"
 },
 {
 "b": "Meetion",
@@ -1341,8 +1330,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-cw330.webp",
 "tag": "ملحقات",
-"id": "p88",
-"fit": "cover"
+"id": "p88"
 },
 {
 "b": "Meetion",
@@ -1353,8 +1341,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-cw310.webp",
 "tag": "ملحقات",
-"id": "p89",
-"fit": "cover"
+"id": "p89"
 },
 {
 "b": "Meetion",
@@ -1365,8 +1352,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-c2000.webp",
 "tag": "ملحقات",
-"id": "p90",
-"fit": "cover"
+"id": "p90"
 },
 {
 "b": "Meetion",
@@ -1377,8 +1363,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-c4120.webp",
 "tag": "ملحقات",
-"id": "p91",
-"fit": "cover"
+"id": "p91"
 },
 {
 "b": "Meetion",
@@ -1389,8 +1374,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-cw216.webp",
 "tag": "ملحقات",
-"id": "p92",
-"fit": "cover"
+"id": "p92"
 },
 {
 "b": "Meetion",
@@ -1401,8 +1385,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-c500.webp",
 "tag": "ملحقات",
-"id": "p93",
-"fit": "cover"
+"id": "p93"
 },
 {
 "b": "Meetion",
@@ -1413,8 +1396,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-c505.webp",
 "tag": "ملحقات",
-"id": "p94",
-"fit": "cover"
+"id": "p94"
 },
 {
 "b": "Meetion",
@@ -1425,8 +1407,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-gw38.webp",
 "tag": "ملحقات",
-"id": "p95",
-"fit": "cover"
+"id": "p95"
 },
 {
 "b": "Meetion",
@@ -1437,8 +1418,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-gw12.webp",
 "tag": "ملحقات",
-"id": "p96",
-"fit": "cover"
+"id": "p96"
 },
 {
 "b": "Meetion",
@@ -1449,8 +1429,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-gw24.webp",
 "tag": "ملحقات",
-"id": "p97",
-"fit": "cover"
+"id": "p97"
 },
 {
 "b": "Meetion",
@@ -1461,8 +1440,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-gw13.webp",
 "tag": "ملحقات",
-"id": "p98",
-"fit": "cover"
+"id": "p98"
 },
 {
 "b": "Meetion",
@@ -1473,8 +1451,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-gm015.webp",
 "tag": "ملحقات",
-"id": "p99",
-"fit": "cover"
+"id": "p99"
 },
 {
 "b": "Meetion",
@@ -1485,8 +1462,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-gm23.webp",
 "tag": "ملحقات",
-"id": "p100",
-"fit": "cover"
+"id": "p100"
 },
 {
 "b": "Meetion",
@@ -1497,8 +1473,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-gm19p.webp",
 "tag": "ملحقات",
-"id": "p101",
-"fit": "cover"
+"id": "p101"
 },
 {
 "b": "Meetion",
@@ -1509,8 +1484,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-m915.webp",
 "tag": "ملحقات",
-"id": "p102",
-"fit": "cover"
+"id": "p102"
 },
 {
 "b": "Meetion",
@@ -1521,8 +1495,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-r390.webp",
 "tag": "ملحقات",
-"id": "p103",
-"fit": "cover"
+"id": "p103"
 },
 {
 "b": "Meetion",
@@ -1533,8 +1506,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-btm002.webp",
 "tag": "ملحقات",
-"id": "p104",
-"fit": "cover"
+"id": "p104"
 },
 {
 "b": "Meetion",
@@ -1545,8 +1517,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-bth003m.webp",
 "tag": "ملحقات",
-"id": "p105",
-"fit": "cover"
+"id": "p105"
 },
 {
 "b": "Meetion",
@@ -1557,8 +1528,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-bth012.webp",
 "tag": "ملحقات",
-"id": "p106",
-"fit": "cover"
+"id": "p106"
 },
 {
 "b": "Meetion",
@@ -1569,8 +1539,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-bth013.webp",
 "tag": "ملحقات",
-"id": "p107",
-"fit": "cover"
+"id": "p107"
 },
 {
 "b": "Meetion",
@@ -1581,8 +1550,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-hp012.webp",
 "tag": "ملحقات",
-"id": "p108",
-"fit": "cover"
+"id": "p108"
 },
 {
 "b": "Meetion",
@@ -1593,8 +1561,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-hp020.webp",
 "tag": "ملحقات",
-"id": "p109",
-"fit": "cover"
+"id": "p109"
 },
 {
 "b": "Meetion",
@@ -1605,8 +1572,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-hp030.webp",
 "tag": "ملحقات",
-"id": "p110",
-"fit": "cover"
+"id": "p110"
 },
 {
 "b": "Meetion",
@@ -1617,8 +1583,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-pd121.webp",
 "tag": "ملحقات",
-"id": "p111",
-"fit": "cover"
+"id": "p111"
 },
 {
 "b": "Meetion",
@@ -1629,8 +1594,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-cp3030.webp",
 "tag": "ملحقات",
-"id": "p112",
-"fit": "cover"
+"id": "p112"
 },
 {
 "b": "Meetion",
@@ -1641,8 +1605,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/meetion-c490.webp",
 "tag": "ملحقات",
-"id": "p113",
-"fit": "cover"
+"id": "p113"
 },
 {
 "b": "NETUM",
@@ -1653,8 +1616,7 @@ window.PRODUCTS=[
 "c": "acc",
 "i": "acc/netum-xl-p801.webp",
 "tag": "طابعات",
-"id": "p114",
-"fit": "cover"
+"id": "p114"
 },
 {
 "b": "Epson",
