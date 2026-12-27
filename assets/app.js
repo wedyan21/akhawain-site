@@ -262,6 +262,7 @@
         '<div class="ci-body">' +
           '<div class="ci-name">' + l.p.b + ' ' + l.p.m + '</div>' +
           '<div class="ci-num">' + (l.p.n || '') + '</div>' +
+          (l.q > 1 && l.p.p ? '<div class="ci-unit">' + l.p.p.toLocaleString('en-US') + ' دولار × ' + l.q + '</div>' : '') +
           '<div class="ci-price">' + sum + '</div>' +
         '</div>' +
         '<div class="ci-side">' +

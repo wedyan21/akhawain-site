@@ -766,3 +766,9 @@ footer h4,.fcol h4{color:#8a9099;font-size:12px;letter-spacing:.1em;font-weight:
 .sheet .spec-table div span:last-child{color:#fff}
 .sheet .pbadges.modal-badges span{color:#ffb3b7;background:rgba(216,31,42,.16);border-color:rgba(216,31,42,.35)}
 .sheet .wnote{color:#ffd0d3}
+
+/* ================= v15 — سلة على غرار xenonye ================= */
+.cart-continue{width:100%;margin-top:8px;background:transparent;border:1px solid rgba(255,255,255,.22);
+  border-radius:10px;padding:12px;color:#e9ecf1;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.cart-continue:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.35)}
+.ci-unit{font-size:11.5px;color:#9aa3ad;margin-top:2px}
