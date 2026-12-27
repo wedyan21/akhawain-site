@@ -414,10 +414,11 @@ footer{padding:56px 0 26px;border-top:1px solid var(--line);background:rgba(255,
   background-size:64px 64px;
   -webkit-mask-image:radial-gradient(120% 90% at 70% 10%,#000 0%,transparent 72%);
           mask-image:radial-gradient(120% 90% at 70% 10%,#000 0%,transparent 72%)}
-.hero .hero-in,.hero .hero-media,.hero .hfloats{position:relative;z-index:2}
+.hero .hero-in,.hero .hero-media{position:relative;z-index:2}
+.hero-media .hfloats{position:absolute;inset:0;z-index:3}
 
 /* عناصر طافية فوق صورة الهيرو */
-.hfloats{position:absolute;inset:0;pointer-events:none}
+.hfloats{position:absolute;inset:0;pointer-events:none;z-index:3}
 .fchip{position:absolute;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:14px;
   font-size:13px;font-weight:700;color:#fff;white-space:nowrap;
   background:rgba(18,18,22,.62);border:1px solid rgba(255,255,255,.16);
@@ -425,9 +426,9 @@ footer{padding:56px 0 26px;border-top:1px solid var(--line);background:rgba(255,
   box-shadow:0 16px 38px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.14);
   opacity:0;animation:chipIn .8s cubic-bezier(.2,.7,.2,1) forwards}
 .fchip i{font-style:normal;color:#ff6b74;font-size:14px;line-height:1}
-.fchip.f1{inset-inline-end:6%;top:16%;animation-delay:.55s}
-.fchip.f2{inset-inline-start:4%;top:38%;animation-delay:.72s}
-.fchip.f3{inset-inline-end:12%;bottom:12%;animation-delay:.9s}
+.fchip.f1{inset-inline-start:4%;top:11%;animation-delay:.55s}
+.fchip.f2{inset-inline-start:7%;bottom:13%;animation-delay:.72s}
+.fchip.f3{inset-inline-end:5%;top:52%;animation-delay:.9s}
 @keyframes chipIn{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion: no-preference){
   .fchip.f1{animation:chipIn .8s cubic-bezier(.2,.7,.2,1) .55s forwards,floaty 7.5s ease-in-out 1.4s infinite}
